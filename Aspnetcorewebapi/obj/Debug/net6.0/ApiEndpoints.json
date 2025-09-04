@@ -1,0 +1,2286 @@
+[
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.ActivateDeActivateDistributorController",
+    "Method": "ActivateDeActivateDistributor",
+    "RelativePath": "api/ActivateDeActivateDistributor",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "DistributorName",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.ActivityMaster",
+    "Method": "ActivityExcelData",
+    "RelativePath": "api/ActivityMaster/ActivityExcel",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.ActivityMaster",
+    "Method": "GetAllDataActivity",
+    "RelativePath": "api/ActivityMaster/GetActivityMaster",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.ApprovalMasterUpdate",
+    "Method": "GetUserData",
+    "RelativePath": "api/ApprovalMasterUpdate/GetUserData",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.ApprovalMasterUpdate",
+    "Method": "GetApprovalMatrixData",
+    "RelativePath": "api/ApprovalMasterUpdate/NameWithUser",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.ApprovalMasterUpdate",
+    "Method": "UpdateDealer",
+    "RelativePath": "api/ApprovalMasterUpdate/UpdateApprovalMaster",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "approvalMaster",
+        "Type": "Aspnetcorewebapi.Controllers.ApprovalMasterUpdate\u002BApprovalMaster",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.ApprovalMatrixNameWithUserController",
+    "Method": "GetApprovalMatrixNameWithUserList",
+    "RelativePath": "api/ApprovalMatrixNameWithUser",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Aspnetcorewebapi.Models.ApprovalMatrixNameWithUserList, Aspnetcorewebapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.BranchController",
+    "Method": "GetBranch",
+    "RelativePath": "api/Branch",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Aspnetcorewebapi.Models.Branchmaster, Aspnetcorewebapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.BranchMastersController",
+    "Method": "BranchMasterXlDownload",
+    "RelativePath": "api/BranchMasters/Branch-Master-XL-Download",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.BranchMastersController",
+    "Method": "BranchMasterData",
+    "RelativePath": "api/BranchMasters/BranchMasterGetData",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Aspnetcorewebapi.Models.Branchmaster, Aspnetcorewebapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.CategoryMappingController",
+    "Method": "Get",
+    "RelativePath": "api/CategoryMapping",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.CategoryMappingController",
+    "Method": "UpdateStatus",
+    "RelativePath": "api/CategoryMapping/SatausUpdate",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "categoryMapping",
+        "Type": "Aspnetcorewebapi.Controllers.CategoryMappingController\u002BCategoryMapping",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.Cn_Create",
+    "Method": "CnDataInsert",
+    "RelativePath": "api/Cn_Create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "payoutid",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "UserId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.Cn_Create",
+    "Method": "GenerateCnId",
+    "RelativePath": "api/Cn_Create",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "CNID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.Cn_Create",
+    "Method": "GetCnData",
+    "RelativePath": "api/Cn_Create/CN-GETDATA",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "chunkNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "chunkSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[Aspnetcorewebapi.Models.RequestedCn, Aspnetcorewebapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.Cn_Create",
+    "Method": "GetPayoutData",
+    "RelativePath": "api/Cn_Create/Created-CN-GETDATA",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "chunkNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "chunkSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.Cn_Create",
+    "Method": "CnGETDATAExcelDownLoad",
+    "RelativePath": "api/Cn_Create/DownLoadExcel_Cn_GetData",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.Cn_Create",
+    "Method": "GETDATAExcelDownLoad",
+    "RelativePath": "api/Cn_Create/DownLoadExcel_Created-CN-GETDATA",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.Cn_Reports",
+    "Method": "GetCnReportData",
+    "RelativePath": "api/Cn_Reports/Cn-Header-Reports",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "chunkNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "chunkSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Aspnetcorewebapi.Models.CnHeaderReport, Aspnetcorewebapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.Cn_Reports",
+    "Method": "CNReportsXlDownLoad",
+    "RelativePath": "api/Cn_Reports/CN-Header-XL-Download",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.Cn_Reports",
+    "Method": "GetCnItemReport",
+    "RelativePath": "api/Cn_Reports/Cn-Item-Reports",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "chunkNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "chunkSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Aspnetcorewebapi.Models.CnHeaderReport, Aspnetcorewebapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.Cn_Reports",
+    "Method": "CNItemReportsXlDownLoad",
+    "RelativePath": "api/Cn_Reports/CN-Item-XL-Download",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.Cn_Reports",
+    "Method": "ItemDataDownloadwithPrams",
+    "RelativePath": "api/Cn_Reports/Cn-Request-Id-Download-Xl",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "CnrequestId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.CNCreationController",
+    "Method": "CNCreation",
+    "RelativePath": "api/CNCreation",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "obj",
+        "Type": "Aspnetcorewebapi.Models.RequstedCN",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.ConsolidateSalesDataSchemeWiseController",
+    "Method": "GetConsolidateSalesDataSchemeWise",
+    "RelativePath": "api/ConsolidateSalesDataSchemeWise",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Aspnetcorewebapi.Models.ConsolidateSalesDataSchemeWise, Aspnetcorewebapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.DealerController",
+    "Method": "GetDealers",
+    "RelativePath": "api/Dealer",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "chunkNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "chunkSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[Aspnetcorewebapi.Models.Dealer, Aspnetcorewebapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.DealerController",
+    "Method": "GetDealer",
+    "RelativePath": "api/Dealer/{BA_GSTIN}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "BA_GSTIN",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Aspnetcorewebapi.Models.Dealer",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.DealerController",
+    "Method": "UpdateDealer",
+    "RelativePath": "api/Dealer/{BA_GSTIN}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "BA_GSTIN",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "updatedDealer",
+        "Type": "Aspnetcorewebapi.Models.DealerUpdate",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.DealerController",
+    "Method": "InserDealer",
+    "RelativePath": "api/Dealer/AddNewDealer",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dealer",
+        "Type": "Aspnetcorewebapi.Models.Dealer",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.DealerController",
+    "Method": "Dealer_Xl_Download",
+    "RelativePath": "api/Dealer/Dealer_Xl_Download",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.DealerController",
+    "Method": "Index",
+    "RelativePath": "api/Dealer/InsertDealer",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "postedFile",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "UserName",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.DealerUpdateBranchDealerTypeController",
+    "Method": "UploadExcel",
+    "RelativePath": "api/DealerUpdateBranchDealerType/updateDealerByExcel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "file",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.DistributorExcelController",
+    "Method": "DownloadDistributors",
+    "RelativePath": "api/DistributorExcel/download",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.DistributorListController",
+    "Method": "GetDistributorList",
+    "RelativePath": "api/DistributorList",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "chunkNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "chunkSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Customer",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.ExcelSalesPayoutController",
+    "Method": "SalesPayout_Xl_Download",
+    "RelativePath": "api/ExcelSalesPayout/SalesPayout_Xl_Download/{schSummaryId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "schSummaryId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.ExcelUploadChildParentController",
+    "Method": "UploadFile",
+    "RelativePath": "api/ExcelUploadChildParent",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "file",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.FinishController",
+    "Method": "GetFinish",
+    "RelativePath": "api/Finish",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Aspnetcorewebapi.Models.Finishmaster, Aspnetcorewebapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.FinishController",
+    "Method": "GetFinishMasterData",
+    "RelativePath": "api/Finish/GetFinishMaster",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "chunkNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "chunkSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.ForgetPassword",
+    "Method": "GenerateOTP",
+    "RelativePath": "api/ForgetPassword",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.ForgetPassword",
+    "Method": "ChangePassword",
+    "RelativePath": "api/ForgetPassword/ChangePasword",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Email",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "password",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "confirmPassword",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.ForgetPassword",
+    "Method": "SendOTPEmail",
+    "RelativePath": "api/ForgetPassword/Opt-Send-Mail",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Email",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.ForgetPassword",
+    "Method": "SaveOpt",
+    "RelativePath": "api/ForgetPassword/Otp-Save",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "OTP",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Email",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.GenerateAmtPayoutController",
+    "Method": "GetGenerateAmounttPayout",
+    "RelativePath": "api/GenerateAmtPayout",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "SchSummaryId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Aspnetcorewebapi.Models.SalesPayout, Aspnetcorewebapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.GenerateAndFreezePayoutController",
+    "Method": "GenerateFreezePayout",
+    "RelativePath": "api/GenerateAndFreezePayout",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "PayOutCalculationId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.Get_SAP_API_ResponseController",
+    "Method": "Get_SAP_API_Response",
+    "RelativePath": "api/Get_SAP_API_Response",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Aspnetcorewebapi.Models.SAPAPIResponseWithDetails, Aspnetcorewebapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.GetCustomersDataController",
+    "Method": "GetCustomerDetails",
+    "RelativePath": "api/GetCustomersData",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Aspnetcorewebapi.Models.CustomerDetails, Aspnetcorewebapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.GetGeneratedPayoutForFinanceController",
+    "Method": "GetGeneratedPayoutForFinance",
+    "RelativePath": "api/GetGeneratedPayoutForFinance",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Aspnetcorewebapi.Models.SalesPayout, Aspnetcorewebapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.GetMaterialController",
+    "Method": "GetMaterialDetails",
+    "RelativePath": "api/GetMaterial",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Aspnetcorewebapi.Models.Material, Aspnetcorewebapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.GetPayouData",
+    "Method": "GetPayoutData",
+    "RelativePath": "api/GetPayouData",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "chunkNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "chunkSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.GetPayouData",
+    "Method": "ExcelDownLoadPayoutHeader",
+    "RelativePath": "api/GetPayouData/DownLoadExcel",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.GetPayouData",
+    "Method": "GetAllPayoutData",
+    "RelativePath": "api/GetPayouData/GetAllPayoutData",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "chunkNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "chunkSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.GetPayouData",
+    "Method": "PayoutItemDataXlDownload",
+    "RelativePath": "api/GetPayouData/PayoutItem-Xl-Download",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "payoutId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.GetPayoutDetalsCustomerWiseController",
+    "Method": "GetPayoutDetalsCustomerWise",
+    "RelativePath": "api/GetPayoutDetalsCustomerWise",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "objFilter",
+        "Type": "Aspnetcorewebapi.Controllers.cfilter",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Aspnetcorewebapi.Models.SalesPayout, Aspnetcorewebapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.GetRequestedDataController",
+    "Method": "GetRequestedDataToAPI",
+    "RelativePath": "api/GetRequestedData",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Aspnetcorewebapi.Models.RequestedData, Aspnetcorewebapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.GetSalesDataController",
+    "Method": "GetSalesInvoice",
+    "RelativePath": "api/GetSalesData",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Aspnetcorewebapi.Models.SalesInvoice, Aspnetcorewebapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.Group",
+    "Method": "GeTGroupTableData",
+    "RelativePath": "api/Group",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "chunkNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "chunkSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Aspnetcorewebapi.Models.Groupedtable, Aspnetcorewebapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.Group",
+    "Method": "Grouped_Xl_Download",
+    "RelativePath": "api/Group/Grouped_Xl_Download",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.Group",
+    "Method": "DownloadExcelFile",
+    "RelativePath": "api/Group/Xl_DownLoad",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "SchemeId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Customer",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.HomeController",
+    "Method": "GetTpointmaster",
+    "RelativePath": "api/Home",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Aspnetcorewebapi.Models.TPointMaster, Aspnetcorewebapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.HomeController",
+    "Method": "CreateTPointMaster",
+    "RelativePath": "api/Home",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pointMaster",
+        "Type": "Aspnetcorewebapi.Models.TPointMaster",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Aspnetcorewebapi.Models.TPointMaster",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.HomeController",
+    "Method": "Edit",
+    "RelativePath": "api/Home/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int64",
+        "IsRequired": true
+      },
+      {
+        "Name": "updatedPointMaster",
+        "Type": "Aspnetcorewebapi.Models.TPointMaster",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.HomeController",
+    "Method": "GetTpointmasterById",
+    "RelativePath": "api/Home/{Id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int64",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Aspnetcorewebapi.Models.TPointMaster",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.LoginUsers",
+    "Method": "Post",
+    "RelativePath": "api/LoginUsers",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "UserLogins",
+        "Type": "Aspnetcorewebapi.Controllers.LoginUsers\u002BUserLogins",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.LoginUsers",
+    "Method": "GetRoleData",
+    "RelativePath": "api/LoginUsers/RoleData",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.MassTransactions",
+    "Method": "GenerateMassId",
+    "RelativePath": "api/MassTransactions",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "RequestedId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.MassTransactions",
+    "Method": "GetAllPayoutData",
+    "RelativePath": "api/MassTransactions/GetData",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Indicator",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "chunkNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "chunkSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.MassTransactions",
+    "Method": "Index",
+    "RelativePath": "api/MassTransactions/MassTransactions",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "postedFile",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "UserName",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Indicator",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.MassTransactions",
+    "Method": "GetDataAndXlDownload",
+    "RelativePath": "api/MassTransactions/XL-Download",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "RequestedId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.MaterialController",
+    "Method": "GetMaterial",
+    "RelativePath": "api/Material",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Aspnetcorewebapi.Models.MaterialMaster, Aspnetcorewebapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.MatrixMasterController",
+    "Method": "GetMatrixMaster",
+    "RelativePath": "api/MatrixMaster",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Aspnetcorewebapi.Models.MatrixMaster, Aspnetcorewebapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.MatrixMasterController",
+    "Method": "CreateMatrixMaster",
+    "RelativePath": "api/MatrixMaster",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "matrixMaster",
+        "Type": "Aspnetcorewebapi.Models.MatrixMaster",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Aspnetcorewebapi.Models.MatrixMaster",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.MatrixMasterController",
+    "Method": "UpdateMatrixMaster",
+    "RelativePath": "api/MatrixMaster/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "matrixMaster",
+        "Type": "Aspnetcorewebapi.Models.MatrixMaster",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Aspnetcorewebapi.Models.MatrixMaster",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.MatrixMasterController",
+    "Method": "GetMatrixMasterById",
+    "RelativePath": "api/MatrixMaster/{Id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Aspnetcorewebapi.Models.MatrixMaster",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.ParentChildController",
+    "Method": "AddParentChild",
+    "RelativePath": "api/ParentChild",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "parentChild",
+        "Type": "Aspnetcorewebapi.Models.ParentChilds",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.ParentChildMappingController",
+    "Method": "GetParentChildMappingList",
+    "RelativePath": "api/ParentChildMapping",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "chunkNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "chunkSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Aspnetcorewebapi.Models.ParentChildMappingList, Aspnetcorewebapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.ParentChildMappingController",
+    "Method": "GetDataAndXlDownload",
+    "RelativePath": "api/ParentChildMapping/XL-Download",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.Xl_Download",
+    "Method": "ParentChildAllData",
+    "RelativePath": "api/ParentChildMappings_Xl_Download",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.PayoutCreation",
+    "Method": "CreatePayout",
+    "RelativePath": "api/PayoutCreation",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "payouts",
+        "Type": "System.Collections.Generic.List\u00601[[Aspnetcorewebapi.Controllers.PayoutCreation\u002BPayoutPrams, Aspnetcorewebapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.PayoutCreation",
+    "Method": "GeneratePayoutId",
+    "RelativePath": "api/PayoutCreation",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "PayoutId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.PointBooster",
+    "Method": "Index",
+    "RelativePath": "api/PointBooster/XlUploadPoint",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "postedFile",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "username",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.PointMasterExcelUploadController",
+    "Method": "Index",
+    "RelativePath": "api/PointMasterExcelUpload",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.PointMasterExcelUploadController",
+    "Method": "Index",
+    "RelativePath": "api/PointMasterExcelUpload",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "postedFile",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.QuatationUploadData",
+    "Method": "Index",
+    "RelativePath": "api/QuatationUploadData",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "postedFile",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.QuotationSheetController",
+    "Method": "Index",
+    "RelativePath": "api/QuotationSheet",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "postedFile",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.QuotationSheetController",
+    "Method": "GetQuotationSheet",
+    "RelativePath": "api/QuotationSheet",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "chunkNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "chunkSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[Aspnetcorewebapi.Models.QuotationSheet, Aspnetcorewebapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.QuotationSheetController",
+    "Method": "ExportToExcelShort",
+    "RelativePath": "api/QuotationSheet/exportExcel",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.ReportData",
+    "Method": "ReportExcelData",
+    "RelativePath": "api/ReportData/ReportExcelData",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "SalesReportData",
+        "Type": "SalesReportData",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.SalesData_Xl_Download",
+    "Method": "DownloadExcelFile",
+    "RelativePath": "api/SalesData_Xl_Download",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "SchemeId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.SchemeExlUploadController",
+    "Method": "Index",
+    "RelativePath": "api/SchemeExlUpload",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "postedFile",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "username",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.SchemeGroupFilter",
+    "Method": "SchemeGroupFilters",
+    "RelativePath": "api/SchemeGroupFilter",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Type",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "value",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.SchemeMass",
+    "Method": "GenerateMassId",
+    "RelativePath": "api/SchemeMass",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ScrequestedId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.SchemeMass",
+    "Method": "GetDataAndExcelDownLoad",
+    "RelativePath": "api/SchemeMass/DownLoadExcel",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "RequestedId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.SchemeMass",
+    "Method": "GetAllSchemeData",
+    "RelativePath": "api/SchemeMass/GetData",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "chunkNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "chunkSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.SchemeMass",
+    "Method": "GetHighestSchemeSequence",
+    "RelativePath": "api/SchemeMass/HighestSchemeSequence",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.SchemeMass",
+    "Method": "Index",
+    "RelativePath": "api/SchemeMass/SchemeMass",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "postedFile",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "UserName",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.SchemeMasterController",
+    "Method": "GetSchemeMaster",
+    "RelativePath": "api/SchemeMaster",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "chunkNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "chunkSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Aspnetcorewebapi.Models.SchemeMaster, Aspnetcorewebapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.SchemeMasterController",
+    "Method": "CreateSchemeMaster",
+    "RelativePath": "api/SchemeMaster",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "schemeMaster",
+        "Type": "Aspnetcorewebapi.Models.SchemeMaster",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Aspnetcorewebapi.Models.SchemeMaster",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.SchemeMasterController",
+    "Method": "UpdateSchemeMaster",
+    "RelativePath": "api/SchemeMaster/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "schemeMaster",
+        "Type": "Aspnetcorewebapi.Models.SchemeMaster",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Aspnetcorewebapi.Models.SchemeMaster",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.SchemeMasterController",
+    "Method": "GetSchemeMasterById",
+    "RelativePath": "api/SchemeMaster/{Id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Aspnetcorewebapi.Models.SchemeMaster",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.SchemeMasterController",
+    "Method": "ChekApprovedOrNotInSalesPayout",
+    "RelativePath": "api/SchemeMaster/ApprovalSalesPayout",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "UserId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "chunkNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "chunkSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Aspnetcorewebapi.Models.PayoutHeader",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.SchemeMasterController",
+    "Method": "ChekApprovedOrNot",
+    "RelativePath": "api/SchemeMaster/ApprovalSchemeList",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "UserId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "chunkNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "chunkSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Aspnetcorewebapi.Models.SchemeMaster",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.SchemeMasterController",
+    "Method": "CloseApiClose",
+    "RelativePath": "api/SchemeMaster/CloseScheme",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "SchemeId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Aspnetcorewebapi.Models.SchemeMaster, Aspnetcorewebapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.SchemeMasterController",
+    "Method": "ExportToExcelShortNew",
+    "RelativePath": "api/SchemeMaster/export",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.SchemeMasterController",
+    "Method": "ExportToExcelShortNew1",
+    "RelativePath": "api/SchemeMaster/exportFewColumnsNew",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.SchemeMasterController",
+    "Method": "ExportToExcelAnother",
+    "RelativePath": "api/SchemeMaster/exportNew",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.UpdateApproverLeveLInSchemeController",
+    "Method": "UpdateApproverLeveLInScheme",
+    "RelativePath": "api/UpdateApproverLeveLInScheme",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "obj",
+        "Type": "Aspnetcorewebapi.Models.UpdateApprovalLevel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.UpdateApproverPayoutController",
+    "Method": "ApprovePayout",
+    "RelativePath": "api/UpdateApproverPayout/approve",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Aspnetcorewebapi.Models.ApprovalRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.UploadSchemeApprovalData",
+    "Method": "Index",
+    "RelativePath": "api/UploadSchemeApprovalData/XlUploadAndInsertData",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "postedFile",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "UserName",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.UsersController",
+    "Method": "GetUserDetail",
+    "RelativePath": "api/Users",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userName",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Password",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.WindowActiveDirectory",
+    "Method": "ValidateUser",
+    "RelativePath": "api/WindowActiveDirectory/validate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "credentials",
+        "Type": "Aspnetcorewebapi.Controllers.UserCredentials",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.ZoneController",
+    "Method": "GetZone",
+    "RelativePath": "api/Zone",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Aspnetcorewebapi.Models.ZoneMaster, Aspnetcorewebapi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.Auth1Controller",
+    "Method": "Callback",
+    "RelativePath": "auth/callback",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.Auth1Controller",
+    "Method": "Login",
+    "RelativePath": "auth/login",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.Auth1Controller",
+    "Method": "Me",
+    "RelativePath": "auth/me",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Aspnetcorewebapi.Controllers.Auth1Controller",
+    "Method": "GetUserInfo",
+    "RelativePath": "auth/userinfo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "token",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

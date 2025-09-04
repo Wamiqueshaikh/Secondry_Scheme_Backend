@@ -1,0 +1,435 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Secondry_Scheme_Backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|d:\\secondry_scheme_backend\\aspnetcorewebapi\\controllers\\schememass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|solutionrelative:aspnetcorewebapi\\controllers\\schememass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|d:\\secondry_scheme_backend\\aspnetcorewebapi\\controllers\\quatationuploaddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|solutionrelative:aspnetcorewebapi\\controllers\\quatationuploaddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|d:\\secondry_scheme_backend\\aspnetcorewebapi\\controllers\\reportdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|solutionrelative:aspnetcorewebapi\\controllers\\reportdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|d:\\secondry_scheme_backend\\aspnetcorewebapi\\controllers\\quotationsheetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|solutionrelative:aspnetcorewebapi\\controllers\\quotationsheetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|d:\\secondry_scheme_backend\\aspnetcorewebapi\\models\\ado_dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|solutionrelative:aspnetcorewebapi\\models\\ado_dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|d:\\secondry_scheme_backend\\aspnetcorewebapi\\controllers\\cn_create.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|solutionrelative:aspnetcorewebapi\\controllers\\cn_create.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|d:\\secondry_scheme_backend\\aspnetcorewebapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|solutionrelative:aspnetcorewebapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|d:\\secondry_scheme_backend\\aspnetcorewebapi\\controllers\\auth1controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|solutionrelative:aspnetcorewebapi\\controllers\\auth1controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|d:\\secondry_scheme_backend\\aspnetcorewebapi\\license\\compat\\licensecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|solutionrelative:aspnetcorewebapi\\license\\compat\\licensecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\stpl\\.nuget\\packages\\epplus\\6.0.3\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|d:\\secondry_scheme_backend\\aspnetcorewebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|solutionrelative:aspnetcorewebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|d:\\secondry_scheme_backend\\aspnetcorewebapi\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|solutionrelative:aspnetcorewebapi\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|d:\\secondry_scheme_backend\\aspnetcorewebapi\\controllers\\categorymappingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|solutionrelative:aspnetcorewebapi\\controllers\\categorymappingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\stpl\\.nuget\\packages\\epplus\\6.2.19\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|d:\\secondry_scheme_backend\\aspnetcorewebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|solutionrelative:aspnetcorewebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|d:\\secondry_scheme_backend\\aspnetcorewebapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|solutionrelative:aspnetcorewebapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|d:\\secondry_scheme_backend\\aspnetcorewebapi\\service\\jwttokengenrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|solutionrelative:aspnetcorewebapi\\service\\jwttokengenrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|d:\\secondry_scheme_backend\\aspnetcorewebapi\\models\\usertokens.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|solutionrelative:aspnetcorewebapi\\models\\usertokens.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|d:\\secondry_scheme_backend\\aspnetcorewebapi\\controllers\\loginusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|solutionrelative:aspnetcorewebapi\\controllers\\loginusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|d:\\secondry_scheme_backend\\aspnetcorewebapi\\controllers\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|solutionrelative:aspnetcorewebapi\\controllers\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|d:\\secondry_scheme_backend\\aspnetcorewebapi\\controllers\\excelsalespayoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|solutionrelative:aspnetcorewebapi\\controllers\\excelsalespayoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|d:\\secondry_scheme_backend\\aspnetcorewebapi\\controllers\\exceluploadchildparentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|solutionrelative:aspnetcorewebapi\\controllers\\exceluploadchildparentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|d:\\secondry_scheme_backend\\aspnetcorewebapi\\controllers\\dealercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|solutionrelative:aspnetcorewebapi\\controllers\\dealercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|d:\\secondry_scheme_backend\\aspnetcorewebapi\\models\\activedirectoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|solutionrelative:aspnetcorewebapi\\models\\activedirectoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|d:\\secondry_scheme_backend\\aspnetcorewebapi\\controllers\\distributorexcelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|solutionrelative:aspnetcorewebapi\\controllers\\distributorexcelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|d:\\secondry_scheme_backend\\aspnetcorewebapi\\controllers\\dealerupdatebranchdealertypecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{564AF782-83ED-48E7-8992-3CB28AF8DD09}|Aspnetcorewebapi\\Aspnetcorewebapi.csproj|solutionrelative:aspnetcorewebapi\\controllers\\dealerupdatebranchdealertypecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QuotationSheetController.cs",
+              "DocumentMoniker": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\QuotationSheetController.cs",
+              "RelativeDocumentMoniker": "Aspnetcorewebapi\\Controllers\\QuotationSheetController.cs",
+              "ToolTip": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\QuotationSheetController.cs",
+              "RelativeToolTip": "Aspnetcorewebapi\\Controllers\\QuotationSheetController.cs",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T07:38:53.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QuatationUploadData.cs",
+              "DocumentMoniker": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\QuatationUploadData.cs",
+              "RelativeDocumentMoniker": "Aspnetcorewebapi\\Controllers\\QuatationUploadData.cs",
+              "ToolTip": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\QuatationUploadData.cs",
+              "RelativeToolTip": "Aspnetcorewebapi\\Controllers\\QuatationUploadData.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T07:38:42.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Cn_Create.cs",
+              "DocumentMoniker": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\Cn_Create.cs",
+              "RelativeDocumentMoniker": "Aspnetcorewebapi\\Controllers\\Cn_Create.cs",
+              "ToolTip": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\Cn_Create.cs",
+              "RelativeToolTip": "Aspnetcorewebapi\\Controllers\\Cn_Create.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAgwH8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T07:23:06.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Auth1Controller.cs",
+              "DocumentMoniker": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\Auth1Controller.cs",
+              "RelativeDocumentMoniker": "Aspnetcorewebapi\\Controllers\\Auth1Controller.cs",
+              "ToolTip": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\Auth1Controller.cs",
+              "RelativeToolTip": "Aspnetcorewebapi\\Controllers\\Auth1Controller.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAiwDgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T08:41:02.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CategoryMappingController.cs",
+              "DocumentMoniker": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\CategoryMappingController.cs",
+              "RelativeDocumentMoniker": "Aspnetcorewebapi\\Controllers\\CategoryMappingController.cs",
+              "ToolTip": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\CategoryMappingController.cs",
+              "RelativeToolTip": "Aspnetcorewebapi\\Controllers\\CategoryMappingController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAuwCMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T06:58:51.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\appsettings.json",
+              "RelativeDocumentMoniker": "Aspnetcorewebapi\\appsettings.json",
+              "ToolTip": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\appsettings.json",
+              "RelativeToolTip": "Aspnetcorewebapi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-08T08:57:52.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "readme.txt",
+              "DocumentMoniker": "C:\\Users\\stpl\\.nuget\\packages\\epplus\\6.0.3\\readme.txt",
+              "ToolTip": "C:\\Users\\stpl\\.nuget\\packages\\epplus\\6.0.3\\readme.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-07-25T09:48:32.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReportData.cs",
+              "DocumentMoniker": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\ReportData.cs",
+              "RelativeDocumentMoniker": "Aspnetcorewebapi\\Controllers\\ReportData.cs",
+              "ToolTip": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\ReportData.cs",
+              "RelativeToolTip": "Aspnetcorewebapi\\Controllers\\ReportData.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T08:36:04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SchemeMass.cs",
+              "DocumentMoniker": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\SchemeMass.cs",
+              "RelativeDocumentMoniker": "Aspnetcorewebapi\\Controllers\\SchemeMass.cs",
+              "ToolTip": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\SchemeMass.cs",
+              "RelativeToolTip": "Aspnetcorewebapi\\Controllers\\SchemeMass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T06:47:12.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Aspnetcorewebapi\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Aspnetcorewebapi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-08T11:26:41.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "JwtTokenGenrator.cs",
+              "DocumentMoniker": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Service\\JwtTokenGenrator.cs",
+              "RelativeDocumentMoniker": "Aspnetcorewebapi\\Service\\JwtTokenGenrator.cs",
+              "ToolTip": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Service\\JwtTokenGenrator.cs",
+              "RelativeToolTip": "Aspnetcorewebapi\\Service\\JwtTokenGenrator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T08:48:47.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": ".gitignore",
+              "DocumentMoniker": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\.gitignore",
+              "RelativeDocumentMoniker": "Aspnetcorewebapi\\.gitignore",
+              "ToolTip": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\.gitignore",
+              "RelativeToolTip": "Aspnetcorewebapi\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-07-28T05:30:25.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Ado_dbContext.cs",
+              "DocumentMoniker": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Models\\Ado_dbContext.cs",
+              "RelativeDocumentMoniker": "Aspnetcorewebapi\\Models\\Ado_dbContext.cs",
+              "ToolTip": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Models\\Ado_dbContext.cs",
+              "RelativeToolTip": "Aspnetcorewebapi\\Models\\Ado_dbContext.cs",
+              "ViewState": "AgIAAHwKAAAAAAAAAAAuwHkKAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T09:01:34.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Aspnetcorewebapi\\Controllers\\UsersController.cs",
+              "ToolTip": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Aspnetcorewebapi\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T09:19:29.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LicenseContext.cs",
+              "DocumentMoniker": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\License\\Compat\\LicenseContext.cs",
+              "RelativeDocumentMoniker": "Aspnetcorewebapi\\License\\Compat\\LicenseContext.cs",
+              "ToolTip": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\License\\Compat\\LicenseContext.cs",
+              "RelativeToolTip": "Aspnetcorewebapi\\License\\Compat\\LicenseContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T09:50:52.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "readme.txt",
+              "DocumentMoniker": "C:\\Users\\stpl\\.nuget\\packages\\epplus\\6.2.19\\readme.txt",
+              "ToolTip": "C:\\Users\\stpl\\.nuget\\packages\\epplus\\6.2.19\\readme.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-07-25T09:50:02.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Program.cs",
+              "RelativeDocumentMoniker": "Aspnetcorewebapi\\Program.cs",
+              "ToolTip": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Program.cs",
+              "RelativeToolTip": "Aspnetcorewebapi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T08:49:27.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserTokens.cs",
+              "DocumentMoniker": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Models\\UserTokens.cs",
+              "RelativeDocumentMoniker": "Aspnetcorewebapi\\Models\\UserTokens.cs",
+              "ToolTip": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Models\\UserTokens.cs",
+              "RelativeToolTip": "Aspnetcorewebapi\\Models\\UserTokens.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T08:53:28.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginUsers.cs",
+              "DocumentMoniker": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\LoginUsers.cs",
+              "RelativeDocumentMoniker": "Aspnetcorewebapi\\Controllers\\LoginUsers.cs",
+              "ToolTip": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\LoginUsers.cs",
+              "RelativeToolTip": "Aspnetcorewebapi\\Controllers\\LoginUsers.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAowEQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T09:07:08.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ActiveDirectoryService.cs",
+              "DocumentMoniker": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Models\\ActiveDirectoryService.cs",
+              "RelativeDocumentMoniker": "Aspnetcorewebapi\\Models\\ActiveDirectoryService.cs",
+              "ToolTip": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Models\\ActiveDirectoryService.cs",
+              "RelativeToolTip": "Aspnetcorewebapi\\Models\\ActiveDirectoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T07:00:54.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Group.cs",
+              "DocumentMoniker": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\Group.cs",
+              "RelativeDocumentMoniker": "Aspnetcorewebapi\\Controllers\\Group.cs",
+              "ToolTip": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\Group.cs",
+              "RelativeToolTip": "Aspnetcorewebapi\\Controllers\\Group.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T07:00:31.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ExcelUploadChildParentController.cs",
+              "DocumentMoniker": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\ExcelUploadChildParentController.cs",
+              "RelativeDocumentMoniker": "Aspnetcorewebapi\\Controllers\\ExcelUploadChildParentController.cs",
+              "ToolTip": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\ExcelUploadChildParentController.cs",
+              "RelativeToolTip": "Aspnetcorewebapi\\Controllers\\ExcelUploadChildParentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T07:00:29.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ExcelSalesPayoutController.cs",
+              "DocumentMoniker": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\ExcelSalesPayoutController.cs",
+              "RelativeDocumentMoniker": "Aspnetcorewebapi\\Controllers\\ExcelSalesPayoutController.cs",
+              "ToolTip": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\ExcelSalesPayoutController.cs",
+              "RelativeToolTip": "Aspnetcorewebapi\\Controllers\\ExcelSalesPayoutController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowAEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T07:00:27.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DistributorExcelController.cs",
+              "DocumentMoniker": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\DistributorExcelController.cs",
+              "RelativeDocumentMoniker": "Aspnetcorewebapi\\Controllers\\DistributorExcelController.cs",
+              "ToolTip": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\DistributorExcelController.cs",
+              "RelativeToolTip": "Aspnetcorewebapi\\Controllers\\DistributorExcelController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T07:00:24.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DealerUpdateBranchDealerTypeController.cs",
+              "DocumentMoniker": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\DealerUpdateBranchDealerTypeController.cs",
+              "RelativeDocumentMoniker": "Aspnetcorewebapi\\Controllers\\DealerUpdateBranchDealerTypeController.cs",
+              "ToolTip": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\DealerUpdateBranchDealerTypeController.cs",
+              "RelativeToolTip": "Aspnetcorewebapi\\Controllers\\DealerUpdateBranchDealerTypeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T07:00:19.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DealerController.cs",
+              "DocumentMoniker": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\DealerController.cs",
+              "RelativeDocumentMoniker": "Aspnetcorewebapi\\Controllers\\DealerController.cs",
+              "ToolTip": "D:\\Secondry_Scheme_Backend\\Aspnetcorewebapi\\Controllers\\DealerController.cs",
+              "RelativeToolTip": "Aspnetcorewebapi\\Controllers\\DealerController.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAcwAQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T07:00:09.168Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

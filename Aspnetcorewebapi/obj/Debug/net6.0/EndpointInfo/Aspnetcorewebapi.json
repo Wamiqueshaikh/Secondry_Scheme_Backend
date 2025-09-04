@@ -1,0 +1,6208 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Aspnetcorewebapi",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/ActivateDeActivateDistributor": {
+      "post": {
+        "tags": [
+          "ActivateDeActivateDistributor"
+        ],
+        "parameters": [
+          {
+            "name": "DistributorName",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ActivityMaster/GetActivityMaster": {
+      "get": {
+        "tags": [
+          "ActivityMaster"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/ActivityMaster/ActivityExcel": {
+      "get": {
+        "tags": [
+          "ActivityMaster"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/ApprovalMasterUpdate/UpdateApprovalMaster": {
+      "put": {
+        "tags": [
+          "ApprovalMasterUpdate"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ApprovalMaster"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ApprovalMaster"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ApprovalMaster"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/ApprovalMasterUpdate/GetUserData": {
+      "get": {
+        "tags": [
+          "ApprovalMasterUpdate"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/ApprovalMasterUpdate/NameWithUser": {
+      "get": {
+        "tags": [
+          "ApprovalMasterUpdate"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/ApprovalMatrixNameWithUser": {
+      "get": {
+        "tags": [
+          "ApprovalMatrixNameWithUser"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ApprovalMatrixNameWithUserList"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ApprovalMatrixNameWithUserList"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ApprovalMatrixNameWithUserList"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/auth/login": {
+      "get": {
+        "tags": [
+          "Auth1"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/auth/callback": {
+      "get": {
+        "tags": [
+          "Auth1"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/auth/userinfo": {
+      "get": {
+        "tags": [
+          "Auth1"
+        ],
+        "parameters": [
+          {
+            "name": "token",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/auth/me": {
+      "get": {
+        "tags": [
+          "Auth1"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Branch": {
+      "get": {
+        "tags": [
+          "Branch"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Branchmaster"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Branchmaster"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Branchmaster"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/BranchMasters/BranchMasterGetData": {
+      "get": {
+        "tags": [
+          "BranchMasters"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Branchmaster"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Branchmaster"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Branchmaster"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/BranchMasters/Branch-Master-XL-Download": {
+      "get": {
+        "tags": [
+          "BranchMasters"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/CategoryMapping": {
+      "get": {
+        "tags": [
+          "CategoryMapping"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/CategoryMapping/SatausUpdate": {
+      "put": {
+        "tags": [
+          "CategoryMapping"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CategoryMapping"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CategoryMapping"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CategoryMapping"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Cn_Create": {
+      "post": {
+        "tags": [
+          "Cn_Create"
+        ],
+        "parameters": [
+          {
+            "name": "payoutid",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "UserId",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "Cn_Create"
+        ],
+        "parameters": [
+          {
+            "name": "CNID",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Cn_Create/CN-GETDATA": {
+      "get": {
+        "tags": [
+          "Cn_Create"
+        ],
+        "parameters": [
+          {
+            "name": "chunkNumber",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "chunkSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 300
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/RequestedCn"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/RequestedCn"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/RequestedCn"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Cn_Create/DownLoadExcel_Cn_GetData": {
+      "get": {
+        "tags": [
+          "Cn_Create"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Cn_Create/Created-CN-GETDATA": {
+      "get": {
+        "tags": [
+          "Cn_Create"
+        ],
+        "parameters": [
+          {
+            "name": "chunkNumber",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "chunkSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 300
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Cn_Create/DownLoadExcel_Created-CN-GETDATA": {
+      "get": {
+        "tags": [
+          "Cn_Create"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Cn_Reports/Cn-Header-Reports": {
+      "get": {
+        "tags": [
+          "Cn_Reports"
+        ],
+        "parameters": [
+          {
+            "name": "chunkNumber",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "chunkSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 200
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CnHeaderReport"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CnHeaderReport"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CnHeaderReport"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Cn_Reports/CN-Header-XL-Download": {
+      "get": {
+        "tags": [
+          "Cn_Reports"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Cn_Reports/Cn-Item-Reports": {
+      "get": {
+        "tags": [
+          "Cn_Reports"
+        ],
+        "parameters": [
+          {
+            "name": "chunkNumber",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "chunkSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 200
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CnHeaderReport"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CnHeaderReport"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CnHeaderReport"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Cn_Reports/Cn-Request-Id-Download-Xl": {
+      "get": {
+        "tags": [
+          "Cn_Reports"
+        ],
+        "parameters": [
+          {
+            "name": "CnrequestId",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Cn_Reports/CN-Item-XL-Download": {
+      "get": {
+        "tags": [
+          "Cn_Reports"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/CNCreation": {
+      "post": {
+        "tags": [
+          "CNCreation"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RequstedCN"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RequstedCN"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/RequstedCN"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ConsolidateSalesDataSchemeWise": {
+      "get": {
+        "tags": [
+          "ConsolidateSalesDataSchemeWise"
+        ],
+        "parameters": [
+          {
+            "name": "pageNumber",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ConsolidateSalesDataSchemeWise"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ConsolidateSalesDataSchemeWise"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ConsolidateSalesDataSchemeWise"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Dealer": {
+      "get": {
+        "tags": [
+          "Dealer"
+        ],
+        "parameters": [
+          {
+            "name": "chunkNumber",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "chunkSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 100
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Dealer"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Dealer"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Dealer"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Dealer/{BA_GSTIN}": {
+      "get": {
+        "tags": [
+          "Dealer"
+        ],
+        "parameters": [
+          {
+            "name": "BA_GSTIN",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Dealer"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Dealer"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Dealer"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Dealer"
+        ],
+        "parameters": [
+          {
+            "name": "BA_GSTIN",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DealerUpdate"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DealerUpdate"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/DealerUpdate"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Dealer/AddNewDealer": {
+      "post": {
+        "tags": [
+          "Dealer"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Dealer"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Dealer"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Dealer"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Dealer/Dealer_Xl_Download": {
+      "get": {
+        "tags": [
+          "Dealer"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Dealer/InsertDealer": {
+      "post": {
+        "tags": [
+          "Dealer"
+        ],
+        "parameters": [
+          {
+            "name": "UserName",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "postedFile": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "postedFile": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/DealerUpdateBranchDealerType/updateDealerByExcel": {
+      "post": {
+        "tags": [
+          "DealerUpdateBranchDealerType"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "file": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "file": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/DistributorExcel/download": {
+      "get": {
+        "tags": [
+          "DistributorExcel"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/DistributorList": {
+      "get": {
+        "tags": [
+          "DistributorList"
+        ],
+        "parameters": [
+          {
+            "name": "chunkNumber",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "chunkSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 300
+            }
+          },
+          {
+            "name": "Customer",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/ExcelSalesPayout/SalesPayout_Xl_Download/{schSummaryId}": {
+      "get": {
+        "tags": [
+          "ExcelSalesPayout"
+        ],
+        "parameters": [
+          {
+            "name": "schSummaryId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/ExcelUploadChildParent": {
+      "post": {
+        "tags": [
+          "ExcelUploadChildParent"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "file": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "file": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Finish": {
+      "get": {
+        "tags": [
+          "Finish"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Finishmaster"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Finishmaster"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Finishmaster"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Finish/GetFinishMaster": {
+      "get": {
+        "tags": [
+          "Finish"
+        ],
+        "parameters": [
+          {
+            "name": "chunkNumber",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "chunkSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 200
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/ForgetPassword/Opt-Send-Mail": {
+      "post": {
+        "tags": [
+          "ForgetPassword"
+        ],
+        "parameters": [
+          {
+            "name": "Email",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/ForgetPassword": {
+      "get": {
+        "tags": [
+          "ForgetPassword"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ForgetPassword/Otp-Save": {
+      "post": {
+        "tags": [
+          "ForgetPassword"
+        ],
+        "parameters": [
+          {
+            "name": "OTP",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Email",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/ForgetPassword/ChangePasword": {
+      "post": {
+        "tags": [
+          "ForgetPassword"
+        ],
+        "parameters": [
+          {
+            "name": "Email",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "password",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "confirmPassword",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/GenerateAmtPayout": {
+      "get": {
+        "tags": [
+          "GenerateAmtPayout"
+        ],
+        "parameters": [
+          {
+            "name": "SchSummaryId",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "pageNumber",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SalesPayout"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SalesPayout"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SalesPayout"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/GenerateAndFreezePayout": {
+      "post": {
+        "tags": [
+          "GenerateAndFreezePayout"
+        ],
+        "parameters": [
+          {
+            "name": "PayOutCalculationId",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Get_SAP_API_Response": {
+      "get": {
+        "tags": [
+          "Get_SAP_API_Response"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SAPAPIResponseWithDetails"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SAPAPIResponseWithDetails"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SAPAPIResponseWithDetails"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/GetCustomersData": {
+      "get": {
+        "tags": [
+          "GetCustomersData"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CustomerDetails"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CustomerDetails"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CustomerDetails"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/GetGeneratedPayoutForFinance": {
+      "get": {
+        "tags": [
+          "GetGeneratedPayoutForFinance"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SalesPayout"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SalesPayout"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SalesPayout"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/GetMaterial": {
+      "get": {
+        "tags": [
+          "GetMaterial"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Material"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Material"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Material"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/GetPayouData": {
+      "get": {
+        "tags": [
+          "GetPayouData"
+        ],
+        "parameters": [
+          {
+            "name": "chunkNumber",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "chunkSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 300
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/GetPayouData/GetAllPayoutData": {
+      "get": {
+        "tags": [
+          "GetPayouData"
+        ],
+        "parameters": [
+          {
+            "name": "chunkNumber",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "chunkSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 200
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/GetPayouData/DownLoadExcel": {
+      "get": {
+        "tags": [
+          "GetPayouData"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/GetPayouData/PayoutItem-Xl-Download": {
+      "get": {
+        "tags": [
+          "GetPayouData"
+        ],
+        "parameters": [
+          {
+            "name": "payoutId",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/GetPayoutDetalsCustomerWise": {
+      "post": {
+        "tags": [
+          "GetPayoutDetalsCustomerWise"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/cfilter"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/cfilter"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/cfilter"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SalesPayout"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SalesPayout"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SalesPayout"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/GetRequestedData": {
+      "get": {
+        "tags": [
+          "GetRequestedData"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/RequestedData"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/RequestedData"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/RequestedData"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/GetSalesData": {
+      "get": {
+        "tags": [
+          "GetSalesData"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SalesInvoice"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SalesInvoice"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SalesInvoice"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Group": {
+      "get": {
+        "tags": [
+          "Group"
+        ],
+        "parameters": [
+          {
+            "name": "chunkNumber",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "chunkSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 100
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Groupedtable"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Groupedtable"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Groupedtable"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Group/Xl_DownLoad": {
+      "get": {
+        "tags": [
+          "Group"
+        ],
+        "parameters": [
+          {
+            "name": "SchemeId",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Customer",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Group/Grouped_Xl_Download": {
+      "get": {
+        "tags": [
+          "Group"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Home": {
+      "get": {
+        "tags": [
+          "Home"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/TPointMaster"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/TPointMaster"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/TPointMaster"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Home"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TPointMaster"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TPointMaster"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/TPointMaster"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/TPointMaster"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TPointMaster"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TPointMaster"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Home/{Id}": {
+      "get": {
+        "tags": [
+          "Home"
+        ],
+        "parameters": [
+          {
+            "name": "Id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/TPointMaster"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TPointMaster"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TPointMaster"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Home/{id}": {
+      "put": {
+        "tags": [
+          "Home"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TPointMaster"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TPointMaster"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/TPointMaster"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/LoginUsers": {
+      "post": {
+        "tags": [
+          "LoginUsers"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UserLogins"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UserLogins"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/UserLogins"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/LoginUsers/RoleData": {
+      "get": {
+        "tags": [
+          "LoginUsers"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/MassTransactions/MassTransactions": {
+      "post": {
+        "tags": [
+          "MassTransactions"
+        ],
+        "parameters": [
+          {
+            "name": "UserName",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Indicator",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "postedFile": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "postedFile": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/MassTransactions": {
+      "get": {
+        "tags": [
+          "MassTransactions"
+        ],
+        "parameters": [
+          {
+            "name": "RequestedId",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/MassTransactions/GetData": {
+      "get": {
+        "tags": [
+          "MassTransactions"
+        ],
+        "parameters": [
+          {
+            "name": "Indicator",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "chunkNumber",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "chunkSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 300
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/MassTransactions/XL-Download": {
+      "get": {
+        "tags": [
+          "MassTransactions"
+        ],
+        "parameters": [
+          {
+            "name": "RequestedId",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Material": {
+      "get": {
+        "tags": [
+          "Material"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/MaterialMaster"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/MaterialMaster"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/MaterialMaster"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/MatrixMaster": {
+      "get": {
+        "tags": [
+          "MatrixMaster"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/MatrixMaster"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/MatrixMaster"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/MatrixMaster"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "MatrixMaster"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MatrixMaster"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MatrixMaster"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/MatrixMaster"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/MatrixMaster"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MatrixMaster"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MatrixMaster"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/MatrixMaster/{Id}": {
+      "get": {
+        "tags": [
+          "MatrixMaster"
+        ],
+        "parameters": [
+          {
+            "name": "Id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/MatrixMaster"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MatrixMaster"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MatrixMaster"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/MatrixMaster/{id}": {
+      "put": {
+        "tags": [
+          "MatrixMaster"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MatrixMaster"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MatrixMaster"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/MatrixMaster"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/MatrixMaster"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MatrixMaster"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MatrixMaster"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ParentChild": {
+      "post": {
+        "tags": [
+          "ParentChild"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ParentChilds"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ParentChilds"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ParentChilds"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/ParentChildMapping": {
+      "get": {
+        "tags": [
+          "ParentChildMapping"
+        ],
+        "parameters": [
+          {
+            "name": "chunkNumber",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "chunkSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 300
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ParentChildMappingList"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ParentChildMappingList"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ParentChildMappingList"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ParentChildMapping/XL-Download": {
+      "get": {
+        "tags": [
+          "ParentChildMapping"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/PayoutCreation": {
+      "post": {
+        "tags": [
+          "PayoutCreation"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/PayoutPrams"
+                }
+              }
+            },
+            "text/json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/PayoutPrams"
+                }
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/PayoutPrams"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "PayoutCreation"
+        ],
+        "parameters": [
+          {
+            "name": "PayoutId",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/PointBooster/XlUploadPoint": {
+      "post": {
+        "tags": [
+          "PointBooster"
+        ],
+        "parameters": [
+          {
+            "name": "username",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "postedFile": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "postedFile": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/PointMasterExcelUpload": {
+      "get": {
+        "tags": [
+          "PointMasterExcelUpload"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "PointMasterExcelUpload"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "postedFile": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "postedFile": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/QuatationUploadData": {
+      "post": {
+        "tags": [
+          "QuatationUploadData"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "postedFile": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "postedFile": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/QuotationSheet": {
+      "post": {
+        "tags": [
+          "QuotationSheet"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "postedFile": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "postedFile": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "QuotationSheet"
+        ],
+        "parameters": [
+          {
+            "name": "chunkNumber",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "chunkSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 100
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/QuotationSheet"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/QuotationSheet"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/QuotationSheet"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/QuotationSheet/exportExcel": {
+      "get": {
+        "tags": [
+          "QuotationSheet"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/ReportData/ReportExcelData": {
+      "post": {
+        "tags": [
+          "ReportData"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SalesReportData"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SalesReportData"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SalesReportData"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/SalesData_Xl_Download": {
+      "get": {
+        "tags": [
+          "SalesData_Xl_Download"
+        ],
+        "parameters": [
+          {
+            "name": "SchemeId",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/SchemeExlUpload": {
+      "post": {
+        "tags": [
+          "SchemeExlUpload"
+        ],
+        "parameters": [
+          {
+            "name": "username",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "postedFile": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "postedFile": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/SchemeGroupFilter": {
+      "get": {
+        "tags": [
+          "SchemeGroupFilter"
+        ],
+        "parameters": [
+          {
+            "name": "Type",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "value",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/SchemeMass/SchemeMass": {
+      "post": {
+        "tags": [
+          "SchemeMass"
+        ],
+        "parameters": [
+          {
+            "name": "UserName",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "postedFile": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "postedFile": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/SchemeMass": {
+      "get": {
+        "tags": [
+          "SchemeMass"
+        ],
+        "parameters": [
+          {
+            "name": "ScrequestedId",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/SchemeMass/GetData": {
+      "get": {
+        "tags": [
+          "SchemeMass"
+        ],
+        "parameters": [
+          {
+            "name": "chunkNumber",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "chunkSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 300
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/SchemeMass/DownLoadExcel": {
+      "get": {
+        "tags": [
+          "SchemeMass"
+        ],
+        "parameters": [
+          {
+            "name": "RequestedId",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/SchemeMass/HighestSchemeSequence": {
+      "get": {
+        "tags": [
+          "SchemeMass"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/SchemeMaster": {
+      "get": {
+        "tags": [
+          "SchemeMaster"
+        ],
+        "parameters": [
+          {
+            "name": "chunkNumber",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "chunkSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 200
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SchemeMaster"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SchemeMaster"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SchemeMaster"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "SchemeMaster"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SchemeMaster"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SchemeMaster"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SchemeMaster"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/SchemeMaster"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SchemeMaster"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SchemeMaster"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/SchemeMaster/CloseScheme": {
+      "get": {
+        "tags": [
+          "SchemeMaster"
+        ],
+        "parameters": [
+          {
+            "name": "SchemeId",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SchemeMaster"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SchemeMaster"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SchemeMaster"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/SchemeMaster/{Id}": {
+      "get": {
+        "tags": [
+          "SchemeMaster"
+        ],
+        "parameters": [
+          {
+            "name": "Id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/SchemeMaster"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SchemeMaster"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SchemeMaster"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/SchemeMaster/{id}": {
+      "put": {
+        "tags": [
+          "SchemeMaster"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SchemeMaster"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SchemeMaster"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SchemeMaster"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/SchemeMaster"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SchemeMaster"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SchemeMaster"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/SchemeMaster/ApprovalSchemeList": {
+      "get": {
+        "tags": [
+          "SchemeMaster"
+        ],
+        "parameters": [
+          {
+            "name": "UserId",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "chunkNumber",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "chunkSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 300
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/SchemeMaster"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SchemeMaster"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SchemeMaster"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/SchemeMaster/ApprovalSalesPayout": {
+      "get": {
+        "tags": [
+          "SchemeMaster"
+        ],
+        "parameters": [
+          {
+            "name": "UserId",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "chunkNumber",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "chunkSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 100
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/PayoutHeader"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PayoutHeader"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PayoutHeader"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/SchemeMaster/export": {
+      "get": {
+        "tags": [
+          "SchemeMaster"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/SchemeMaster/exportNew": {
+      "get": {
+        "tags": [
+          "SchemeMaster"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/SchemeMaster/exportFewColumnsNew": {
+      "get": {
+        "tags": [
+          "SchemeMaster"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/UpdateApproverLeveLInScheme": {
+      "post": {
+        "tags": [
+          "UpdateApproverLeveLInScheme"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateApprovalLevel"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateApprovalLevel"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateApprovalLevel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/UpdateApproverPayout/approve": {
+      "post": {
+        "tags": [
+          "UpdateApproverPayout"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ApprovalRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ApprovalRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ApprovalRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/UploadSchemeApprovalData/XlUploadAndInsertData": {
+      "post": {
+        "tags": [
+          "UploadSchemeApprovalData"
+        ],
+        "parameters": [
+          {
+            "name": "UserName",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "postedFile": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "postedFile": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Users": {
+      "get": {
+        "tags": [
+          "Users"
+        ],
+        "parameters": [
+          {
+            "name": "userName",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Password",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/WindowActiveDirectory/validate": {
+      "post": {
+        "tags": [
+          "WindowActiveDirectory"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UserCredentials"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UserCredentials"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/UserCredentials"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/ParentChildMappings_Xl_Download": {
+      "get": {
+        "tags": [
+          "Xl_Download"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Zone": {
+      "get": {
+        "tags": [
+          "Zone"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ZoneMaster"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ZoneMaster"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ZoneMaster"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ApprovalMaster": {
+        "type": "object",
+        "properties": {
+          "matrixId": {
+            "type": "string",
+            "nullable": true
+          },
+          "level1": {
+            "type": "string",
+            "nullable": true
+          },
+          "level2": {
+            "type": "string",
+            "nullable": true
+          },
+          "level3": {
+            "type": "string",
+            "nullable": true
+          },
+          "level4": {
+            "type": "string",
+            "nullable": true
+          },
+          "level5": {
+            "type": "string",
+            "nullable": true
+          },
+          "level6": {
+            "type": "string",
+            "nullable": true
+          },
+          "level7": {
+            "type": "string",
+            "nullable": true
+          },
+          "level8": {
+            "type": "string",
+            "nullable": true
+          },
+          "level9": {
+            "type": "string",
+            "nullable": true
+          },
+          "level10": {
+            "type": "string",
+            "nullable": true
+          },
+          "userId": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ApprovalMatrixNameWithUserList": {
+        "type": "object",
+        "properties": {
+          "matrixId": {
+            "type": "string",
+            "nullable": true
+          },
+          "matrixName": {
+            "type": "string",
+            "nullable": true
+          },
+          "type": {
+            "type": "string",
+            "nullable": true
+          },
+          "level1": {
+            "type": "string",
+            "nullable": true
+          },
+          "level2": {
+            "type": "string",
+            "nullable": true
+          },
+          "level3": {
+            "type": "string",
+            "nullable": true
+          },
+          "level4": {
+            "type": "string",
+            "nullable": true
+          },
+          "level5": {
+            "type": "string",
+            "nullable": true
+          },
+          "level6": {
+            "type": "string",
+            "nullable": true
+          },
+          "level7": {
+            "type": "string",
+            "nullable": true
+          },
+          "level8": {
+            "type": "string",
+            "nullable": true
+          },
+          "level9": {
+            "type": "string",
+            "nullable": true
+          },
+          "level10": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ApprovalRequest": {
+        "type": "object",
+        "properties": {
+          "payoutId": {
+            "type": "string",
+            "nullable": true
+          },
+          "matrixId": {
+            "type": "string",
+            "nullable": true
+          },
+          "approvalStatus": {
+            "type": "string",
+            "nullable": true
+          },
+          "approvalId": {
+            "type": "string",
+            "nullable": true
+          },
+          "approvalLevel": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Branchmaster": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "branchCode": {
+            "type": "string",
+            "nullable": true
+          },
+          "branchName": {
+            "type": "string",
+            "nullable": true
+          },
+          "regionId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "regionCode": {
+            "type": "string",
+            "nullable": true
+          },
+          "regionName": {
+            "type": "string",
+            "nullable": true
+          },
+          "salesOffice": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "plant": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "CategoryMapping": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "type": "string",
+            "nullable": true
+          },
+          "subCategory": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "cfilter": {
+        "type": "object",
+        "properties": {
+          "bA_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "region": {
+            "type": "string",
+            "nullable": true
+          },
+          "branch": {
+            "type": "string",
+            "nullable": true
+          },
+          "category": {
+            "type": "string",
+            "nullable": true
+          },
+          "subCategory": {
+            "type": "string",
+            "nullable": true
+          },
+          "finish": {
+            "type": "string",
+            "nullable": true
+          },
+          "material": {
+            "type": "string",
+            "nullable": true
+          },
+          "bA_GSTIN": {
+            "type": "string",
+            "nullable": true
+          },
+          "schemeId": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CnHeaderReport": {
+        "type": "object",
+        "properties": {
+          "cnRequestId": {
+            "type": "string",
+            "nullable": true
+          },
+          "cnCreatedOn": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "cnCreatedBy": {
+            "type": "string",
+            "nullable": true
+          },
+          "distributorCode": {
+            "type": "string",
+            "nullable": true
+          },
+          "distributorName": {
+            "type": "string",
+            "nullable": true
+          },
+          "distributorSalesOffice": {
+            "type": "string",
+            "nullable": true
+          },
+          "branchName": {
+            "type": "string",
+            "nullable": true
+          },
+          "region": {
+            "type": "string",
+            "nullable": true
+          },
+          "dealerCode": {
+            "type": "string",
+            "nullable": true
+          },
+          "dealerName": {
+            "type": "string",
+            "nullable": true
+          },
+          "creditMemo": {
+            "type": "string",
+            "nullable": true
+          },
+          "invoice": {
+            "type": "string",
+            "nullable": true
+          },
+          "payoutCreatedOn": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "payoutCreatedBy": {
+            "type": "string",
+            "nullable": true
+          },
+          "schemeId": {
+            "type": "string",
+            "nullable": true
+          },
+          "schemeName": {
+            "type": "string",
+            "nullable": true
+          },
+          "payoutId": {
+            "type": "string",
+            "nullable": true
+          },
+          "errorType": {
+            "type": "string",
+            "nullable": true
+          },
+          "errorMessage": {
+            "type": "string",
+            "nullable": true
+          },
+          "cnAmount": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ConsolidateSalesDataSchemeWise": {
+        "type": "object",
+        "properties": {
+          "consolidateSummaryId": {
+            "type": "string",
+            "nullable": true
+          },
+          "schemeId": {
+            "type": "string",
+            "nullable": true
+          },
+          "finish": {
+            "type": "string",
+            "nullable": true
+          },
+          "material": {
+            "type": "string",
+            "nullable": true
+          },
+          "point": {
+            "type": "string",
+            "nullable": true
+          },
+          "unit": {
+            "type": "string",
+            "nullable": true
+          },
+          "type": {
+            "type": "string",
+            "nullable": true
+          },
+          "region": {
+            "type": "string",
+            "nullable": true
+          },
+          "branchCode": {
+            "type": "string",
+            "nullable": true
+          },
+          "category": {
+            "type": "string",
+            "nullable": true
+          },
+          "subCategory": {
+            "type": "string",
+            "nullable": true
+          },
+          "baCode": {
+            "type": "string",
+            "nullable": true
+          },
+          "schStartDate": {
+            "type": "string",
+            "nullable": true
+          },
+          "schEndDate": {
+            "type": "string",
+            "nullable": true
+          },
+          "totalSaleQty": {
+            "type": "string",
+            "nullable": true
+          },
+          "returnSaleQty": {
+            "type": "string",
+            "nullable": true
+          },
+          "totalSaleNetQty": {
+            "type": "string",
+            "nullable": true
+          },
+          "totalSaleAmount": {
+            "type": "string",
+            "nullable": true
+          },
+          "netSaleAmount": {
+            "type": "string",
+            "nullable": true
+          },
+          "customer": {
+            "type": "string",
+            "nullable": true
+          },
+          "discountAmount": {
+            "type": "string",
+            "nullable": true
+          },
+          "amountAfterDiscount": {
+            "type": "string",
+            "nullable": true
+          },
+          "errorCode": {
+            "type": "string",
+            "nullable": true
+          },
+          "errorMessage": {
+            "type": "string",
+            "nullable": true
+          },
+          "totRecords": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CustomerDetails": {
+        "type": "object",
+        "properties": {
+          "customer": {
+            "type": "string",
+            "nullable": true
+          },
+          "name1": {
+            "type": "string",
+            "nullable": true
+          },
+          "city": {
+            "type": "string",
+            "nullable": true
+          },
+          "region": {
+            "type": "string",
+            "nullable": true
+          },
+          "countryName": {
+            "type": "string",
+            "nullable": true
+          },
+          "eMail": {
+            "type": "string",
+            "nullable": true
+          },
+          "gstin": {
+            "type": "string",
+            "nullable": true
+          },
+          "pan": {
+            "type": "string",
+            "nullable": true
+          },
+          "creationDate": {
+            "type": "string",
+            "nullable": true
+          },
+          "errorCode": {
+            "type": "string",
+            "nullable": true
+          },
+          "errorMessage": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Dealer": {
+        "type": "object",
+        "properties": {
+          "bA_GSTIN": {
+            "type": "string",
+            "nullable": true
+          },
+          "bA_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "branch_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "bA_Type": {
+            "type": "string",
+            "nullable": true
+          },
+          "dealer_Type": {
+            "type": "string",
+            "nullable": true
+          },
+          "bA_Region": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "DealerUpdate": {
+        "type": "object",
+        "properties": {
+          "branch_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "dealer_Type": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Finishmaster": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "type": "string",
+            "nullable": true
+          },
+          "subcategory": {
+            "type": "string",
+            "nullable": true
+          },
+          "finish": {
+            "type": "string",
+            "nullable": true
+          },
+          "createdBy": {
+            "type": "string",
+            "nullable": true
+          },
+          "createdOn": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "updatedBy": {
+            "type": "string",
+            "nullable": true
+          },
+          "updatedOn": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "archivalDatetime": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "status": {
+            "type": "string",
+            "nullable": true
+          },
+          "finishdesc": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Groupedtable": {
+        "type": "object",
+        "properties": {
+          "schemeId": {
+            "type": "string",
+            "nullable": true
+          },
+          "customer": {
+            "type": "string",
+            "nullable": true
+          },
+          "netQty": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "netAmount": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "pointsSamebranch": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "pointsAllbranch": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "qtnQty": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "qtnPoints": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "slabachievedSb": {
+            "type": "string",
+            "nullable": true
+          },
+          "slabachievedAb": {
+            "type": "string",
+            "nullable": true
+          },
+          "payoutachievedSb": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "payoutachievedAb": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "payoutamountSb": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "payoutamountAb": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "schemeName": {
+            "type": "string",
+            "nullable": true
+          },
+          "schemeSequence": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "baName": {
+            "type": "string",
+            "nullable": true
+          },
+          "branchCode": {
+            "type": "string",
+            "nullable": true
+          },
+          "baType": {
+            "type": "string",
+            "nullable": true
+          },
+          "dealerType": {
+            "type": "string",
+            "nullable": true
+          },
+          "baRegion": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Material": {
+        "type": "object",
+        "properties": {
+          "materialTypeDesc": {
+            "type": "string",
+            "nullable": true
+          },
+          "materialDescription": {
+            "type": "string",
+            "nullable": true
+          },
+          "materialCharacterstics01Desc": {
+            "type": "string",
+            "nullable": true
+          },
+          "materialCharacterstics02Desc": {
+            "type": "string",
+            "nullable": true
+          },
+          "materialCharacterstics03Desc": {
+            "type": "string",
+            "nullable": true
+          },
+          "materialCharacterstics04Desc": {
+            "type": "string",
+            "nullable": true
+          },
+          "materialCharacterstics05Desc": {
+            "type": "string",
+            "nullable": true
+          },
+          "materialCharacterstics06Desc": {
+            "type": "string",
+            "nullable": true
+          },
+          "errorCode": {
+            "type": "string",
+            "nullable": true
+          },
+          "errorMessage": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "MaterialMaster": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "materialCode": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "materialName": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "MatrixMaster": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "matrixName": {
+            "type": "string",
+            "nullable": true
+          },
+          "matrixId": {
+            "type": "string",
+            "nullable": true
+          },
+          "level1Approver": {
+            "type": "string",
+            "nullable": true
+          },
+          "level2Approver": {
+            "type": "string",
+            "nullable": true
+          },
+          "level3Approver": {
+            "type": "string",
+            "nullable": true
+          },
+          "level4Approver": {
+            "type": "string",
+            "nullable": true
+          },
+          "level5Approver": {
+            "type": "string",
+            "nullable": true
+          },
+          "level6Approver": {
+            "type": "string",
+            "nullable": true
+          },
+          "level7Approver": {
+            "type": "string",
+            "nullable": true
+          },
+          "level8Approver": {
+            "type": "string",
+            "nullable": true
+          },
+          "level9Approver": {
+            "type": "string",
+            "nullable": true
+          },
+          "level10Approver": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ParentChildMappingList": {
+        "type": "object",
+        "properties": {
+          "dealerName": {
+            "type": "string",
+            "nullable": true
+          },
+          "gstNo": {
+            "type": "string",
+            "nullable": true
+          },
+          "type": {
+            "type": "string",
+            "nullable": true
+          },
+          "parentId": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ParentChilds": {
+        "type": "object",
+        "properties": {
+          "dealerName": {
+            "type": "string",
+            "nullable": true
+          },
+          "gstNo": {
+            "type": "string",
+            "nullable": true
+          },
+          "type": {
+            "type": "string",
+            "nullable": true
+          },
+          "parentId": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "PayoutHeader": {
+        "type": "object",
+        "properties": {
+          "schemeId": {
+            "type": "string",
+            "nullable": true
+          },
+          "customer": {
+            "type": "string",
+            "nullable": true
+          },
+          "netQty": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "netAmount": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "pointsSamebranch": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "pointsAllbranch": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "qtnQty": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "qtnPoints": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "slabachievedSb": {
+            "type": "string",
+            "nullable": true
+          },
+          "slabachievedAb": {
+            "type": "string",
+            "nullable": true
+          },
+          "payoutachievedSb": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "payoutachievedAb": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "payoutamountSb": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "payoutamountAb": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "schemeName": {
+            "type": "string",
+            "nullable": true
+          },
+          "schemeSequence": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "baName": {
+            "type": "string",
+            "nullable": true
+          },
+          "branchCode": {
+            "type": "string",
+            "nullable": true
+          },
+          "baType": {
+            "type": "string",
+            "nullable": true
+          },
+          "dealerType": {
+            "type": "string",
+            "nullable": true
+          },
+          "baRegion": {
+            "type": "string",
+            "nullable": true
+          },
+          "sno": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "payoutid": {
+            "type": "string",
+            "nullable": true
+          },
+          "createdon": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "createdby": {
+            "type": "string",
+            "nullable": true
+          },
+          "payoutType": {
+            "type": "string",
+            "nullable": true
+          },
+          "matrixId": {
+            "type": "string",
+            "nullable": true
+          },
+          "approverId": {
+            "type": "string",
+            "nullable": true
+          },
+          "approvalStatus": {
+            "type": "string",
+            "nullable": true
+          },
+          "approverLevel": {
+            "type": "string",
+            "nullable": true
+          },
+          "approverDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "cnstatus": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "PayoutPrams": {
+        "type": "object",
+        "properties": {
+          "userid": {
+            "type": "string",
+            "nullable": true
+          },
+          "schemeId": {
+            "type": "string",
+            "nullable": true
+          },
+          "bA_GSTIN": {
+            "type": "string",
+            "nullable": true
+          },
+          "type": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "QuotationSheet": {
+        "type": "object",
+        "properties": {
+          "secSaleInvId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "region": {
+            "type": "string",
+            "nullable": true
+          },
+          "branchOfficeName": {
+            "type": "string",
+            "nullable": true
+          },
+          "voucherNo": {
+            "type": "string",
+            "nullable": true
+          },
+          "voucherDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "distributorCodeSap": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "distributorName": {
+            "type": "string",
+            "nullable": true
+          },
+          "distributorGst": {
+            "type": "string",
+            "nullable": true
+          },
+          "baCode": {
+            "type": "string",
+            "nullable": true
+          },
+          "baName": {
+            "type": "string",
+            "nullable": true
+          },
+          "baGstin": {
+            "type": "string",
+            "nullable": true
+          },
+          "itemCodeSap": {
+            "type": "string",
+            "nullable": true
+          },
+          "itemDescription": {
+            "type": "string",
+            "nullable": true
+          },
+          "itemGroup": {
+            "type": "string",
+            "nullable": true
+          },
+          "brandMisGroup": {
+            "type": "string",
+            "nullable": true
+          },
+          "brandGroup": {
+            "type": "string",
+            "nullable": true
+          },
+          "brandSubGroup": {
+            "type": "string",
+            "nullable": true
+          },
+          "saleQtyDiscounted": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "amountAfterDiscount": {
+            "type": "string",
+            "nullable": true
+          },
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "RequestedCn": {
+        "type": "object",
+        "properties": {
+          "cnRequestId": {
+            "type": "string",
+            "nullable": true
+          },
+          "payoutid": {
+            "type": "string",
+            "nullable": true
+          },
+          "distributorCodeSap": {
+            "type": "string",
+            "nullable": true
+          },
+          "creditMemo": {
+            "type": "string",
+            "nullable": true
+          },
+          "invoice": {
+            "type": "string",
+            "nullable": true
+          },
+          "errorType": {
+            "type": "string",
+            "nullable": true
+          },
+          "errorMessage": {
+            "type": "string",
+            "nullable": true
+          },
+          "sno": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "createdon": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "createdby": {
+            "type": "string",
+            "nullable": true
+          },
+          "headerText": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "RequestedData": {
+        "type": "object",
+        "properties": {
+          "requestID": {
+            "type": "string",
+            "nullable": true
+          },
+          "payoutID": {
+            "type": "string",
+            "nullable": true
+          },
+          "distributionChannel": {
+            "type": "string",
+            "nullable": true
+          },
+          "divisionCustomer": {
+            "type": "string",
+            "nullable": true
+          },
+          "customer": {
+            "type": "string",
+            "nullable": true
+          },
+          "plant": {
+            "type": "string",
+            "nullable": true
+          },
+          "lineItem": {
+            "type": "string",
+            "nullable": true
+          },
+          "material": {
+            "type": "string",
+            "nullable": true
+          },
+          "quantity": {
+            "type": "string",
+            "nullable": true
+          },
+          "uom": {
+            "type": "string",
+            "nullable": true
+          },
+          "payoutAmount": {
+            "type": "string",
+            "nullable": true
+          },
+          "schemeId": {
+            "type": "string",
+            "nullable": true
+          },
+          "requestDate": {
+            "type": "string",
+            "nullable": true
+          },
+          "schemeName": {
+            "type": "string",
+            "nullable": true
+          },
+          "bacode": {
+            "type": "string",
+            "nullable": true
+          },
+          "baname": {
+            "type": "string",
+            "nullable": true
+          },
+          "impData": {
+            "type": "string",
+            "nullable": true
+          },
+          "errorCode": {
+            "type": "string",
+            "nullable": true
+          },
+          "errorMessage": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "RequstedCN": {
+        "type": "object",
+        "properties": {
+          "requestedId": {
+            "type": "string",
+            "nullable": true
+          },
+          "salesOrganisation": {
+            "type": "string",
+            "nullable": true
+          },
+          "distributionChannel": {
+            "type": "string",
+            "nullable": true
+          },
+          "divisionCustomer": {
+            "type": "string",
+            "nullable": true
+          },
+          "customer": {
+            "type": "string",
+            "nullable": true
+          },
+          "plant": {
+            "type": "string",
+            "nullable": true
+          },
+          "line_Item": {
+            "type": "string",
+            "nullable": true
+          },
+          "material": {
+            "type": "string",
+            "nullable": true
+          },
+          "quantity": {
+            "type": "string",
+            "nullable": true
+          },
+          "uom": {
+            "type": "string",
+            "nullable": true
+          },
+          "conditionAmount": {
+            "type": "string",
+            "nullable": true
+          },
+          "customerReference": {
+            "type": "string",
+            "nullable": true
+          },
+          "textId": {
+            "type": "string",
+            "nullable": true
+          },
+          "schemeid": {
+            "type": "string",
+            "nullable": true
+          },
+          "schemeName": {
+            "type": "string",
+            "nullable": true
+          },
+          "baCode": {
+            "type": "string",
+            "nullable": true
+          },
+          "baName": {
+            "type": "string",
+            "nullable": true
+          },
+          "qty": {
+            "type": "string",
+            "nullable": true
+          },
+          "net_Amounts": {
+            "type": "string",
+            "nullable": true
+          },
+          "itremBrndGrp": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SalesInvoice": {
+        "type": "object",
+        "properties": {
+          "secSaleInvID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "voucher_Date": {
+            "type": "string",
+            "nullable": true
+          },
+          "sale_Qty": {
+            "type": "number",
+            "format": "double"
+          },
+          "foC_Qty": {
+            "type": "number",
+            "format": "double"
+          },
+          "basic_Rate": {
+            "type": "number",
+            "format": "double"
+          },
+          "amount": {
+            "type": "number",
+            "format": "double"
+          },
+          "discount_Amount": {
+            "type": "number",
+            "format": "double"
+          },
+          "amount_After_Discount": {
+            "type": "number",
+            "format": "double"
+          },
+          "distributor_code": {
+            "type": "string",
+            "nullable": true
+          },
+          "distributor_Code_SAP": {
+            "type": "string",
+            "nullable": true
+          },
+          "distributor_name": {
+            "type": "string",
+            "nullable": true
+          },
+          "distributor_gst": {
+            "type": "string",
+            "nullable": true
+          },
+          "bA_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "bA_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "bA_GSTIN": {
+            "type": "string",
+            "nullable": true
+          },
+          "region": {
+            "type": "string",
+            "nullable": true
+          },
+          "branch_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "category": {
+            "type": "string",
+            "nullable": true
+          },
+          "subCategory": {
+            "type": "string",
+            "nullable": true
+          },
+          "finish": {
+            "type": "string",
+            "nullable": true
+          },
+          "item_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "transaction_Type": {
+            "type": "string",
+            "nullable": true
+          },
+          "errorCode": {
+            "type": "string",
+            "nullable": true
+          },
+          "errorMessage": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SalesPayout": {
+        "type": "object",
+        "properties": {
+          "schSummaryId": {
+            "type": "string",
+            "nullable": true
+          },
+          "secSaleInvID": {
+            "type": "string",
+            "nullable": true
+          },
+          "payOutCalculationId": {
+            "type": "string",
+            "nullable": true
+          },
+          "region": {
+            "type": "string",
+            "nullable": true
+          },
+          "branch_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "schemeName": {
+            "type": "string",
+            "nullable": true
+          },
+          "schemeId": {
+            "type": "string",
+            "nullable": true
+          },
+          "point": {
+            "type": "number",
+            "format": "double"
+          },
+          "unit": {
+            "type": "string",
+            "nullable": true
+          },
+          "type": {
+            "type": "string",
+            "nullable": true
+          },
+          "category": {
+            "type": "string",
+            "nullable": true
+          },
+          "subCategory": {
+            "type": "string",
+            "nullable": true
+          },
+          "finish": {
+            "type": "string",
+            "nullable": true
+          },
+          "material": {
+            "type": "string",
+            "nullable": true
+          },
+          "distributor_code": {
+            "type": "string",
+            "nullable": true
+          },
+          "distributor_name": {
+            "type": "string",
+            "nullable": true
+          },
+          "distributor_Code_SAP": {
+            "type": "string",
+            "nullable": true
+          },
+          "distributor_gst": {
+            "type": "string",
+            "nullable": true
+          },
+          "bA_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "bA_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "bA_GSTIN": {
+            "type": "string",
+            "nullable": true
+          },
+          "target_Achieved_After_State_Check": {
+            "type": "string",
+            "nullable": true
+          },
+          "payout_Amount_Same_Branch": {
+            "type": "string",
+            "nullable": true
+          },
+          "total_Sale_Qty": {
+            "type": "string",
+            "nullable": true
+          },
+          "return_QTY": {
+            "type": "string",
+            "nullable": true
+          },
+          "net_QTY": {
+            "type": "string",
+            "nullable": true
+          },
+          "netComparisonQty": {
+            "type": "string",
+            "nullable": true
+          },
+          "netComparisonAmount": {
+            "type": "string",
+            "nullable": true
+          },
+          "growthSalePercentage": {
+            "type": "string",
+            "nullable": true
+          },
+          "slabAchievedPercentage": {
+            "type": "string",
+            "nullable": true
+          },
+          "total_Sale_Amount": {
+            "type": "string",
+            "nullable": true
+          },
+          "total_Return_Amount": {
+            "type": "string",
+            "nullable": true
+          },
+          "net_Amount": {
+            "type": "string",
+            "nullable": true
+          },
+          "basic_Rate": {
+            "type": "string",
+            "nullable": true
+          },
+          "foC_Qty": {
+            "type": "string",
+            "nullable": true
+          },
+          "discount_Amount": {
+            "type": "string",
+            "nullable": true
+          },
+          "amountAfterDiscount": {
+            "type": "string",
+            "nullable": true
+          },
+          "target_Achieved": {
+            "type": "string",
+            "nullable": true
+          },
+          "slab_Achieved": {
+            "type": "string",
+            "nullable": true
+          },
+          "amount_For_Payout": {
+            "type": "string",
+            "nullable": true
+          },
+          "createdOn": {
+            "type": "string",
+            "nullable": true
+          },
+          "voucherDate": {
+            "type": "string",
+            "nullable": true
+          },
+          "slab1GrowthPercentage": {
+            "type": "string",
+            "nullable": true
+          },
+          "slab2GrowthPercentage": {
+            "type": "string",
+            "nullable": true
+          },
+          "slab3GrowthPercentage": {
+            "type": "string",
+            "nullable": true
+          },
+          "slab4GrowthPercentage": {
+            "type": "string",
+            "nullable": true
+          },
+          "slab5GrowthPercentage": {
+            "type": "string",
+            "nullable": true
+          },
+          "slab6GrowthPercentage": {
+            "type": "string",
+            "nullable": true
+          },
+          "slab7GrowthPercentage": {
+            "type": "string",
+            "nullable": true
+          },
+          "slab8GrowthPercentage": {
+            "type": "string",
+            "nullable": true
+          },
+          "slab9GrowthPercentage": {
+            "type": "string",
+            "nullable": true
+          },
+          "slab10GrowthPercentage": {
+            "type": "string",
+            "nullable": true
+          },
+          "slab11GrowthPercentage": {
+            "type": "string",
+            "nullable": true
+          },
+          "slab12GrowthPercentage": {
+            "type": "string",
+            "nullable": true
+          },
+          "slab13GrowthPercentage": {
+            "type": "string",
+            "nullable": true
+          },
+          "slab14GrowthPercentage": {
+            "type": "string",
+            "nullable": true
+          },
+          "slab15GrowthPercentage": {
+            "type": "string",
+            "nullable": true
+          },
+          "qty": {
+            "type": "string",
+            "nullable": true
+          },
+          "net_Amounts": {
+            "type": "string",
+            "nullable": true
+          },
+          "itemBrndGrp": {
+            "type": "string",
+            "nullable": true
+          },
+          "totalSalesPoints": {
+            "type": "string",
+            "nullable": true
+          },
+          "amount_For_Payout_Qty_Wise": {
+            "type": "string",
+            "nullable": true
+          },
+          "sale_Qty_Discounted": {
+            "type": "string",
+            "nullable": true
+          },
+          "errorCode": {
+            "type": "string",
+            "nullable": true
+          },
+          "errorMessage": {
+            "type": "string",
+            "nullable": true
+          },
+          "totRecords": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SalesReportData": {
+        "type": "object",
+        "properties": {
+          "fromSchemeId": {
+            "type": "string",
+            "nullable": true
+          },
+          "toSchemeId": {
+            "type": "string",
+            "nullable": true
+          },
+          "fromCreatedOn": {
+            "type": "string",
+            "nullable": true
+          },
+          "toCreatedOn": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SAPAPIResponseWithDetails": {
+        "type": "object",
+        "properties": {
+          "requestedId": {
+            "type": "string",
+            "nullable": true
+          },
+          "payoutId": {
+            "type": "string",
+            "nullable": true
+          },
+          "customer": {
+            "type": "string",
+            "nullable": true
+          },
+          "conditionAmount": {
+            "type": "string",
+            "nullable": true
+          },
+          "cnUniqueId": {
+            "type": "string",
+            "nullable": true
+          },
+          "creditMemo": {
+            "type": "string",
+            "nullable": true
+          },
+          "creditMemoInvoice": {
+            "type": "string",
+            "nullable": true
+          },
+          "distributor_name": {
+            "type": "string",
+            "nullable": true
+          },
+          "distributor_City": {
+            "type": "string",
+            "nullable": true
+          },
+          "bA_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "bA_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "schemeId": {
+            "type": "string",
+            "nullable": true
+          },
+          "schemeName": {
+            "type": "string",
+            "nullable": true
+          },
+          "bA_City": {
+            "type": "string",
+            "nullable": true
+          },
+          "bA_GSTIN": {
+            "type": "string",
+            "nullable": true
+          },
+          "sapErrorType": {
+            "type": "string",
+            "nullable": true
+          },
+          "sapErrorMessage": {
+            "type": "string",
+            "nullable": true
+          },
+          "createdON": {
+            "type": "string",
+            "nullable": true
+          },
+          "errorCode": {
+            "type": "string",
+            "nullable": true
+          },
+          "errorMessage": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SchemeMaster": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "schmeId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "schemeId": {
+            "type": "string",
+            "nullable": true
+          },
+          "schemeName": {
+            "type": "string",
+            "nullable": true
+          },
+          "schemeSequence": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "startDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "endDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "lastComparisonStartDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "lastComparisonEndDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "region": {
+            "type": "string",
+            "nullable": true
+          },
+          "branch": {
+            "type": "string",
+            "nullable": true
+          },
+          "customer": {
+            "type": "string",
+            "nullable": true
+          },
+          "category": {
+            "type": "string",
+            "nullable": true
+          },
+          "subCategory": {
+            "type": "string",
+            "nullable": true
+          },
+          "finish": {
+            "type": "string",
+            "nullable": true
+          },
+          "materialCode": {
+            "type": "string",
+            "nullable": true
+          },
+          "type": {
+            "type": "string",
+            "nullable": true
+          },
+          "unit": {
+            "type": "string",
+            "nullable": true
+          },
+          "slab1Value1": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab1Value2": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab1GrowthPercentage": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab2Value1": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab2Value2": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab2GrowthPercentage": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab3Value1": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab3Value2": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab3GrowthPercentage": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab4Value1": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab4Value2": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab4GrowthPercentage": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab5Value1": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab5Value2": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab5GrowthPercentage": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab6Value1": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab6Value2": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab6GrowthPercentage": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab7Value1": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab7Value2": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab7GrowthPercentage": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab8Value1": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab8Value2": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab8GrowthPercentage": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab9Value1": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab9Value2": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab9GrowthPercentage": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab10Value1": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab10Value2": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab10GrowthPercentage": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab11Value1": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab11Value2": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab11GrowthPercentage": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab12Value1": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab12Value2": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab12GrowthPercentage": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab13Value1": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab13Value2": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab13GrowthPercentage": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab14Value1": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab14Value2": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab14GrowthPercentage": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab15Value1": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab15Value2": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "slab15GrowthPercentage": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "status": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "matrixId": {
+            "type": "string",
+            "nullable": true
+          },
+          "approverId": {
+            "type": "string",
+            "nullable": true
+          },
+          "approvalStatus": {
+            "type": "string",
+            "nullable": true
+          },
+          "approverLevel": {
+            "type": "string",
+            "nullable": true
+          },
+          "approvalDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "createdOn": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "createdBy": {
+            "type": "string",
+            "nullable": true
+          },
+          "changedBy": {
+            "type": "string",
+            "nullable": true
+          },
+          "changedOn": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "batype": {
+            "type": "string",
+            "nullable": true
+          },
+          "lockedOn": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "point": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "dealerType": {
+            "type": "string",
+            "nullable": true
+          },
+          "customerName": {
+            "type": "string",
+            "nullable": true
+          },
+          "regionNames": {
+            "type": "string",
+            "nullable": true
+          },
+          "branchNames": {
+            "type": "string",
+            "nullable": true
+          },
+          "closingDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "adhocStatus": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "TPointMaster": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "startDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "endDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "zoneId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "branchId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "batypeId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "distributorId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "dealerId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "categoryId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "subCategoryId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "finishId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "materialId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "rejected": {
+            "type": "string",
+            "nullable": true
+          },
+          "createdBy": {
+            "type": "string",
+            "nullable": true
+          },
+          "createdOn": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "changedBy": {
+            "type": "string",
+            "nullable": true
+          },
+          "changedOn": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "rejectedOn": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "rejectedBy": {
+            "type": "string",
+            "nullable": true
+          },
+          "status": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "pointId": {
+            "type": "string",
+            "nullable": true
+          },
+          "points": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "sequence": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "customer": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "UpdateApprovalLevel": {
+        "type": "object",
+        "properties": {
+          "matrixId": {
+            "type": "string",
+            "nullable": true
+          },
+          "approvalStatus": {
+            "type": "string",
+            "nullable": true
+          },
+          "userId": {
+            "type": "string",
+            "nullable": true
+          },
+          "schemeId": {
+            "type": "string",
+            "nullable": true
+          },
+          "level": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "UserCredentials": {
+        "type": "object",
+        "properties": {
+          "username": {
+            "type": "string",
+            "nullable": true
+          },
+          "password": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "UserLogins": {
+        "type": "object",
+        "properties": {
+          "userName": {
+            "type": "string",
+            "nullable": true
+          },
+          "pasword": {
+            "type": "string",
+            "nullable": true
+          },
+          "email": {
+            "type": "string",
+            "nullable": true
+          },
+          "role": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ZoneMaster": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "zone": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "zoneName": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}
